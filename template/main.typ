@@ -1,5 +1,4 @@
-// #import "@local/qiqss-slides-typst:0.3.0": *
-#import "../lib.typ": *
+#import "@local/qiqss-slides-typst:0.3.0": *
 
 #show: qiqss-theme.with(
   aspect-ratio: "16-9", // "16-9" or "4-3"
