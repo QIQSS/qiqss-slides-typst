@@ -1,11 +1,12 @@
 [package]
 name = "qiqss-slides-typst"
-version = "0.2.4"
+version = "0.3.0"
 entrypoint = "lib.typ"
 authors = ["Yannick Lapointe <@yalap13>"]
 license = "MIT"
 description = "A presentation slides template for the QIQSS research group at Université de Sherbrooke."
 repository = "https://github.com/yalap13/qiqss-slides-typst.git"
+exclude = ["*.pdf", ".DS_Store", "*.html", ".git"]
 
 [template]
 path = "template"

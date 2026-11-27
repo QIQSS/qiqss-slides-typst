@@ -17,5 +17,23 @@ in your project. You would then import the template as
 You can also use [this small CLI program](https://github.com/yalap13/typi) to install the
 template in the typst local data directory. You can then import the template as
 ```typst
-#import "@local/qiqss-slides-typst:0.2.0": *
+#import "@local/qiqss-slides-typst:0.3.0": *
 ```
+
+## Now using Typstage 0.3.0 as backend
+
+The Typstage 0.3.0 package allows for html, pdf or bundle (html + pdf + pdf handout) export
+of the presentation. This means it is now possible to add animations to the slides or add videos
+and gifs (when exporting in html). Refer to [Typstage's documentation](https://loewe1000.github.io/typstage/)
+for more information on its functionalities.
+
+With Typst 0.15 or later, run this from the repository root to build the example.
+
+```sh
+typst compile --root . --features bundle,html --format bundle template/main.typ out
+```
+
+Open `out/talk.html` to present. The example also writes `out/slides.pdf` and a
+three-slides-per-page `out/handout.pdf`. In `qiqss-theme.with(...)`, use
+`bundle: (html: "talk.html", slides: "slides.pdf", handout: "handout.pdf", per-sheet: 3)`
+to choose filenames and the handout layout. Set a filename to `none` to omit that output.
